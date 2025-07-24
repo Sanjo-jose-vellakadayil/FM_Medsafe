@@ -35,7 +35,7 @@ class _LoginTextFieldState extends State<LoginTextField> {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return SizedBox(
       height: 60, // consistent height for all fields
       child: TextFormField(
         controller: widget.controller,

@@ -20,7 +20,7 @@ class SignUp extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(top: 61, left: 89, right: 89),
                 child: Image.asset(
-                  'assets/sign_Up_image.png',
+                  'assets/images/sign_Up_image.png',
                   width: MediaQuery.of(context).size.width,
                   height: 224,
                 ),

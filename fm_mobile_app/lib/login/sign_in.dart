@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:fm_mobile_app/customeWidgets/login_text_field.dart';
+import 'package:fm_mobile_app/dash_board.dart';
+import 'package:fm_mobile_app/login/enter_otp.dart';
 import 'package:fm_mobile_app/login/sign_up.dart';
 
 class SignIn extends StatelessWidget {
@@ -19,7 +21,7 @@ class SignIn extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(top: 61, left: 89, right: 89),
                 child: Image.asset(
-                  "assets/sign_In_image.png",
+                  "assets/images/sign_In_image.png",
                   width: 224,
                   height: 224,
                 ),
@@ -48,7 +50,12 @@ class SignIn extends StatelessWidget {
                 child: Align(
                   alignment: Alignment.centerRight,
                   child: TextButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => EnterOtp()),
+                      );
+                    },
                     child: Text(
                       'Forgot password?',
                       style: TextStyle(
@@ -66,7 +73,12 @@ class SignIn extends StatelessWidget {
                   height: 60,
                   width: MediaQuery.of(context).size.width,
                   child: ElevatedButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => DashBoard()),
+                      );
+                    },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: Color(0xFFFFAB24),
                       shape: RoundedRectangleBorder(
