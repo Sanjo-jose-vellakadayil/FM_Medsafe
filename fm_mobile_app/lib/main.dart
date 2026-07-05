@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:fm_mobile_app/login/sign_in.dart';
+import 'package:fm_mobile_app/custom_splash_screen.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
   runApp(const MyApp());
 }
 
@@ -11,6 +12,6 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: SignIn());
+    return MaterialApp(home: CustomSplashScreen());
   }
 }
